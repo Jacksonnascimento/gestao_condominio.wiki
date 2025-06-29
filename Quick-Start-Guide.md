@@ -63,6 +63,6 @@ O projeto está configurado para usar o PostgreSQL. A maneira mais fácil de sub
     ```bash
     mvn spring-boot:run
     ```
-3.  Se tudo ocorrer bem, a API estará rodando em `https://gestao-condominio-api.onrender.com/`.
+3.  Se tudo ocorrer bem, a API estará rodando em `http://localhost:8080`.
 
 Você pode verificar se a aplicação está no ar acessando a documentação da API gerada automaticamente pelo Swagger em: `http://localhost:8080/swagger-ui.html`
